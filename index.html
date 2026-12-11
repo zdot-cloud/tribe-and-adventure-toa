@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f0c09" />
+  <title>ট্রাইব ও এডভেঞ্চার — TOA | বাংলা ডকুমেন্টারি আর্কাইভ</title>
+  <meta name="description" content="ট্রাইব ও এডভেঞ্চার (TOA) — বিশ্বের দুর্গম আদিবাসী জনপদ, রোমাঞ্চকর অভিযান, হারিয়ে যাওয়া ইতিহাস এবং বিজ্ঞানের অজানা অধ্যায়ের বাংলা ডকুমেন্টারি সংগ্রহশালা।" />
+
+  <!-- Editorial Bengali Typography: Tiro Bangla (Display Serif) + Hind Siliguri (Clean Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="stylesheet" href="styles.css?v=6" />
+</head>
+<body>
+  <!-- Subtle Editorial Paper/Film Texture -->
+  <div class="editorial-grain" aria-hidden="true"></div>
+
+  <!-- Borderless Floating Editorial Header (ZERO top bars or lines) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="ট্রাইব ও এডভেঞ্চার হোম">
+        <img src="assets/logo.jpg" alt="TOA — ট্রাইব ও এডভেঞ্চার লোগো" class="brand-emblem" width="44" height="44" />
+        <div class="brand-copy">
+          <span class="brand-title">ট্রাইব ও এডভেঞ্চার</span>
+          <span class="brand-sub">ডকুমেন্টারি আর্কাইভ</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="মূল নেভিগেশন">
+        <a href="#featured" data-section="featured">নির্বাচিত</a>
+        <a href="#archive" data-section="archive">আর্কাইভ</a>
+        <a href="#expeditions" data-section="expeditions">অভিযান সূচি</a>
+        <a href="#manifesto" data-section="manifesto">পরিচিতি</a>
+
+        <!-- Mobile-only Subscribe CTA inside Drawer -->
+        <a
+          href="https://www.youtube.com/channel/UCETUe8VnXn1VieGQga8PjMg?sub_confirmation=1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-editorial btn-editorial-cream mobile-nav-cta"
+        >
+          <span>ইউটিউবে সাবস্ক্রাইব করুন</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10" />
+          </svg>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://www.youtube.com/channel/UCETUe8VnXn1VieGQga8PjMg?sub_confirmation=1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-editorial btn-editorial-cream desktop-sub-btn"
+          data-magnetic="0.16"
+        >
+          <span>সাবস্ক্রাইব করুন</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10" />
+          </svg>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="siteNav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Full-Bleed Documentary Cinema Hero -->
+    <section class="hero" id="hero" data-parallax-section>
+      <div class="hero-media">
+        <div
+          class="hero-still"
+          data-parallax-bg
+          style="background-image: url('assets/hero-bg.jpg');"
+        ></div>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="hero-kicker hero-fade">বাংলা ডকুমেন্টারি চলচ্চিত্র ও অভিযান</p>
+
+          <h1 class="hero-headline" aria-label="অজানা পৃথিবীর গভীর থেকে তুলে আনা বাস্তব গল্প">
+            <span class="mask-line"><span class="mask-inner hero-line">অজানা পৃথিবীর</span></span>
+            <span class="mask-line"><span class="mask-inner hero-line">গভীর থেকে তুলে আনা</span></span>
+            <span class="mask-line"><span class="mask-inner hero-line hero-line-accent">বাস্তব গল্প।</span></span>
+          </h1>
+
+          <p class="hero-lead hero-fade">
+            দুর্গম অ্যামাজনের আদিবাসী জনপদ থেকে হিমালয়ের বরফঢাকা পথ, প্রাচীন সাম্রাজ্যের উত্থান-পতন থেকে আধুনিক বিজ্ঞানের গোপন অধ্যায়—প্রতিটি গল্প নির্ভুল গবেষণা ও সিনেমাটিক বর্ণনায়।
+          </p>
+
+          <div class="hero-actions hero-fade">
+            <button
+              type="button"
+              class="btn-play-main"
+              data-play-video="MpOEYzXwXzM"
+              data-video-title="মানুষ কি সত্যিই অমর হতে চলেছে? সুইজারল্যান্ডের গোপন ল্যাবের অন্দরমহল"
+              data-magnetic="0.18"
+            >
+              <span class="play-disc">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8.5 6.5v11l9-5.5-9-5.5z" />
+                </svg>
+              </span>
+              <span class="play-text">
+                <strong>সর্বশেষ চলচ্চিত্র দেখুন</strong>
+                <small>সুইজারল্যান্ডের গোপন ল্যাব • ক্রায়োনিক্স</small>
+              </span>
+            </button>
+
+            <a href="#archive" class="link-editorial hero-archive-link">
+              <span>সব ডকুমেন্টারি দেখুন</span>
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M19 12l-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Editorial Latest Film Still -->
+        <aside class="hero-preview hero-fade">
+          <button
+            type="button"
+            class="film-still-trigger"
+            data-play-video="MpOEYzXwXzM"
+            data-video-title="মানুষ কি সত্যিই অমর হতে চলেছে? সুইজারল্যান্ডের গোপন ল্যাবের অন্দরমহল"
+            aria-label="সর্বশেষ ডকুমেন্টারি প্লে করুন"
+          >
+            <span class="still-meta-top">
+              <span>নতুন সংযোজন</span>
+              <span>ডিসেম্বর ২০২৬</span>
+            </span>
+            <div class="still-frame">
+              <img
+                src="https://i.ytimg.com/vi/MpOEYzXwXzM/maxresdefault.jpg"
+                data-fallback="https://i.ytimg.com/vi/MpOEYzXwXzM/hqdefault.jpg"
+                alt="সুইজারল্যান্ডের গোপন ল্যাবের অন্দরমহল"
+                class="yt-thumb"
+                loading="eager"
+              />
+              <span class="still-play-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 6.5v11l9-5.5-9-5.5z" /></svg>
+              </span>
+            </div>
+            <span class="still-caption">মানুষ কি সত্যিই অমর হতে চলেছে? সুইজারল্যান্ডের গোপন ল্যাবের অন্দরমহল</span>
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Chapter 01: Asymmetric Editorial Feature (Dark Espresso Canvas) -->
+    <section class="section section-dark" id="featured">
+      <div class="container">
+        <div class="chapter-header" data-reveal>
+          <span class="chapter-num">০১</span>
+          <div>
+            <span class="eyebrow">নির্বাচিত চলচ্চিত্র</span>
+            <h2 class="section-heading">অ্যামাজনের গহীনে ইয়ানোমামি উপজাতি</h2>
+          </div>
+        </div>
+
+        <div class="editorial-spread">
+          <figure
+            class="spread-media"
+            data-clip-reveal
+            data-play-video="tlRvJI_ivj4"
+            data-video-title="পোশাক কী জিনিস তারা জানে না! অ্যামাজনে কঠিন জঙ্গল জীবন — ইয়ানোমামি উপজাতি"
+            tabindex="0"
+            role="button"
+            aria-label="ইয়ানোমামি উপজাতি ডকুমেন্টারি দেখুন"
+          >
+            <img
+              src="https://i.ytimg.com/vi/tlRvJI_ivj4/maxresdefault.jpg"
+              data-fallback="https://i.ytimg.com/vi/tlRvJI_ivj4/hqdefault.jpg"
+              alt="ইয়ানোমামি উপজাতির জঙ্গল জীবন"
+              class="yt-thumb"
+            />
+            <span class="spread-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8.5 6.5v11l9-5.5-9-5.5z" />
+              </svg>
+            </span>
+          </figure>
+
+          <div class="spread-copy" data-reveal>
+            <div class="spread-meta">
+              <span>আদিবাসী ও ট্রাইব</span>
+              <span class="meta-sep">/</span>
+              <span>অ্যামাজন বেসিন, ব্রাজিল</span>
+            </div>
+
+            <h3 class="spread-title">
+              পোশাক কী জিনিস তারা জানে না—আধুনিক সভ্যতার বাইরে টিকে থাকা এক প্রাচীন জনপদ।
+            </h3>
+
+            <p class="spread-desc">
+              দক্ষিণ আমেরিকার ঘন রেইনফরেস্টের ভেতর শতাব্দীর পর শতাব্দী ধরে প্রকৃতির নিয়মে জীবন যাপন করে আসছে ইয়ানোমামি গোষ্ঠী। তাদের শিকার, সমাজব্যবস্থা এবং বাইরের পৃথিবীর সঙ্গে সংঘাতের এক প্রামাণ্য গল্প।
+            </p>
+
+            <div class="spread-actions">
+              <button
+                type="button"
+                class="btn-editorial btn-editorial-brass"
+                data-play-video="tlRvJI_ivj4"
+                data-video-title="পোশাক কী জিনিস তারা জানে না! অ্যামাজনে কঠিন জঙ্গল জীবন — ইয়ানোমামি উপজাতি"
+                data-magnetic="0.16"
+              >
+                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8.5 6.5v11l9-5.5-9-5.5z" />
+                </svg>
+                <span>ডকুমেন্টারি দেখুন</span>
+              </button>
+
+              <a
+                href="https://www.youtube.com/watch?v=tlRvJI_ivj4"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-editorial"
+              >
+                <span>ইউটিউবে দেখুন</span>
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02: Archival Parchment Catalogue (Warm Paper Editorial Contrast) -->
+    <section class="section section-parchment" id="archive">
+      <div class="container">
+        <div class="archive-top" data-reveal>
+          <div class="chapter-header chapter-header-light">
+            <span class="chapter-num">০২</span>
+            <div>
+              <span class="eyebrow eyebrow-dark">পূর্ণাঙ্গ সংগ্রহশালা</span>
+              <h2 class="section-heading section-heading-dark">সাম্প্রতিক ডকুমেন্টারি আর্কাইভ</h2>
+            </div>
+          </div>
+
+          <a
+            href="https://www.youtube.com/channel/UCETUe8VnXn1VieGQga8PjMg/videos"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link-editorial link-editorial-dark"
+          >
+            <span>ইউটিউব চ্যানেলে সব ভিডিও</span>
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Swipeable Typographic Category Tabs (Single-Row Clean Underline on Mobile & Desktop) -->
+        <div class="tab-bar-outer" data-reveal>
+          <div class="tab-bar" role="tablist" aria-label="ডকুমেন্টারি বিষয়">
+            <button type="button" class="tab-btn active" data-filter="all" role="tab" aria-selected="true">সবগুলো <sup class="tab-count">৯</sup></button>
+            <button type="button" class="tab-btn" data-filter="tribe" role="tab" aria-selected="false">আদিবাসী ও ট্রাইব <sup class="tab-count">২</sup></button>
+            <button type="button" class="tab-btn" data-filter="adventure" role="tab" aria-selected="false">অ্যাডভেঞ্চার <sup class="tab-count">২</sup></button>
+            <button type="button" class="tab-btn" data-filter="history" role="tab" aria-selected="false">অজানা ইতিহাস <sup class="tab-count">৩</sup></button>
+            <button type="button" class="tab-btn" data-filter="science" role="tab" aria-selected="false">বিজ্ঞান ও রহস্য <sup class="tab-count">২</sup></button>
+          </div>
+        </div>
+
+        <!-- Editorial Film Catalogue Grid -->
+        <div class="catalogue-grid" id="catalogueGrid"></div>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Interactive World Expedition Index -->
+    <section class="section section-dark" id="expeditions">
+      <div class="container">
+        <div class="chapter-header" data-reveal>
+          <span class="chapter-num">০৩</span>
+          <div>
+            <span class="eyebrow">বিশ্ব অভিযান সূচি</span>
+            <h2 class="section-heading">পৃথিবীর যেসব অঞ্চলে আমাদের গল্প ছড়িয়ে আছে</h2>
+          </div>
+        </div>
+
+        <div class="expedition-stage">
+          <!-- Typographic Editorial Directory -->
+          <ul class="expedition-list" id="expeditionList" role="list">
+            <li>
+              <button type="button" class="exp-row active" data-loc="amazon" aria-pressed="true">
+                <span class="exp-index">০১</span>
+                <span class="exp-place">অ্যামাজন অরণ্য, ব্রাজিল</span>
+                <span class="exp-tag">আদিবাসী ও ট্রাইব</span>
+                <svg class="exp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="exp-row" data-loc="himalaya" aria-pressed="false">
+                <span class="exp-index">০২</span>
+                <span class="exp-place">হিমালয় ও এভারেস্ট, নেপাল</span>
+                <span class="exp-tag">আদিবাসী ও ট্রাইব</span>
+                <svg class="exp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="exp-row" data-loc="mesopotamia" aria-pressed="false">
+                <span class="exp-index">০৩</span>
+                <span class="exp-place">প্রাচীন মেসোপটেমিয়া, ইরাক</span>
+                <span class="exp-tag">অজানা ইতিহাস</span>
+                <svg class="exp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="exp-row" data-loc="switzerland" aria-pressed="false">
+                <span class="exp-index">০৪</span>
+                <span class="exp-place">ক্রায়োনিক্স ল্যাব, সুইজারল্যান্ড</span>
+                <span class="exp-tag">বিজ্ঞান ও রহস্য</span>
+                <svg class="exp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="exp-row" data-loc="laos" aria-pressed="false">
+                <span class="exp-index">০৫</span>
+                <span class="exp-place">১০০০ ফিট গভীর গুহা, লাওস</span>
+                <span class="exp-tag">অ্যাডভেঞ্চার</span>
+                <svg class="exp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="exp-row" data-loc="tromelin" aria-pressed="false">
+                <span class="exp-index">০৬</span>
+                <span class="exp-place">ট্রোমেলিন দ্বীপ, ভারত মহাসাগর</span>
+                <span class="exp-tag">অ্যাডভেঞ্চার</span>
+                <svg class="exp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </button>
+            </li>
+          </ul>
+
+          <!-- Live Film Still Preview Panel (Shown FIRST on mobile so taps update immediately above!) -->
+          <div class="expedition-viewer" id="expeditionViewer">
+            <div
+              class="viewer-frame"
+              id="viewerFrame"
+              data-play-video="tlRvJI_ivj4"
+              data-video-title="পোশাক কী জিনিস তারা জানে না! অ্যামাজনে কঠিন জঙ্গল জীবন — ইয়ানোমামি উপজাতি"
+              tabindex="0"
+              role="button"
+              aria-label="এই অঞ্চলের ডকুমেন্টারি দেখুন"
+            >
+              <img
+                id="viewerImg"
+                src="https://i.ytimg.com/vi/tlRvJI_ivj4/maxresdefault.jpg"
+                data-fallback="https://i.ytimg.com/vi/tlRvJI_ivj4/hqdefault.jpg"
+                alt="অ্যামাজন অরণ্যের ডকুমেন্টারি দৃশ্য"
+                class="yt-thumb"
+              />
+              <span class="viewer-play-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8.5 6.5v11l9-5.5-9-5.5z" />
+                </svg>
+              </span>
+            </div>
+            <div class="viewer-copy" id="viewerCopy">
+              <span class="viewer-coord" id="viewerCoord">অ্যামাজন বেসিন • ৩°০৬' উঃ, ৬৪°০০' পঃ</span>
+              <h3 id="viewerTitle">পোশাক কী জিনিস তারা জানে না! অ্যামাজনে কঠিন জঙ্গল জীবন — ইয়ানোমামি উপজাতি</h3>
+              <p id="viewerDesc">দক্ষিণ আমেরিকার গভীর অ্যামাজন অরণ্যে বসবাসকারী প্রাচীন ইয়ানোমামি উপজাতির অজানা জীবনধারা, সংগ্রাম ও সংস্কৃতির এক অনন্য ডকুমেন্টারি।</p>
+              <button
+                type="button"
+                class="link-editorial"
+                id="viewerWatchBtn"
+                data-play-video="tlRvJI_ivj4"
+                data-video-title="পোশাক কী জিনিস তারা জানে না! অ্যামাজনে কঠিন জঙ্গল জীবন — ইয়ানোমামি উপজাতি"
+              >
+                <span>এই চলচ্চিত্রটি দেখুন</span>
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 04: Brand Manifesto & Reader Topic Proposal (Warm Parchment Finale) -->
+    <section class="section section-parchment" id="manifesto">
+      <div class="container manifesto-grid">
+        <div class="manifesto-story" data-reveal>
+          <div class="emblem-showcase">
+            <img src="assets/logo.jpg" alt="TOA — ট্রাইব ও এডভেঞ্চার অফিসিয়াল লোগো" class="emblem-large" width="108" height="108" />
+          </div>
+          <span class="eyebrow eyebrow-dark">আমাদের কথা</span>
+          <h2 class="section-heading section-heading-dark">বাংলা ভাষায় পৃথিবীকে নতুন চোখে দেখা</h2>
+          <p class="manifesto-text">
+            <strong>ট্রাইব ও এডভেঞ্চার — TOA</strong> বিশ্বাস করে, পৃথিবীর সবচেয়ে বিস্ময়কর গল্পগুলো কোনো কল্পকাহিনী নয়—সেগুলো ছড়িয়ে আছে অদেখা অরণ্যে, বরফঢাকা গিরিপথে আর ইতিহাসের ধুলো জমা পাতায়। নির্ভরযোগ্য তথ্য আর প্রাণবন্ত বাংলা বর্ণনায় সেই গল্পগুলোই আমরা তুলে ধরি প্রতিটি এপিসোডে।
+          </p>
+          <a
+            href="https://www.youtube.com/channel/UCETUe8VnXn1VieGQga8PjMg?sub_confirmation=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-editorial btn-editorial-dark"
+            data-magnetic="0.16"
+          >
+            <span>ইউটিউবে আমাদের সাথে যুক্ত হোন</span>
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="proposal-col" data-reveal>
+          <span class="eyebrow eyebrow-dark">দর্শকদের প্রস্তাবনা</span>
+          <h3 class="proposal-heading">পরবর্তী ডকুমেন্টারি কোন বিষয়ে দেখতে চান?</h3>
+          <p class="proposal-sub">কোনো অজানা উপজাতি, ঐতিহাসিক ঘটনা বা রহস্যময় স্থান নিয়ে জানার আগ্রহ থাকলে আমাদের লিখে জানান।</p>
+
+          <form class="editorial-form" id="suggestForm">
+            <div class="field-group">
+              <label for="viewerName">আপনার নাম</label>
+              <input type="text" id="viewerName" placeholder="যেমন: তানভীর আহমেদ" autocomplete="name" required />
+            </div>
+
+            <div class="field-group select-group">
+              <label for="topicCategory">বিষয়ের ধরন</label>
+              <div class="select-wrap">
+                <select id="topicCategory">
+                  <option value="আদিবাসী ও ট্রাইব">আদিবাসী ও ট্রাইব</option>
+                  <option value="অ্যাডভেঞ্চার ও অভিযান">অ্যাডভেঞ্চার ও অভিযান</option>
+                  <option value="অজানা ইতিহাস">অজানা ইতিহাস</option>
+                  <option value="বিজ্ঞান ও রহস্য">বিজ্ঞান ও রহস্য</option>
+                </select>
+                <svg class="select-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="topicIdea">আপনার প্রস্তাবিত বিষয়</label>
+              <textarea id="topicIdea" rows="3" placeholder="যেমন: পাপুয়া নিউ গিনির করোওয়াই উপজাতি অথবা প্রাচীন ইনকা সভ্যতার হারানো শহর..." required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn-editorial btn-editorial-brass" data-magnetic="0.16">
+                <span>প্রস্তাবনা পাঠান</span>
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </button>
+              <p class="form-status" id="formFeedback" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Grounded Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="TOA লোগো" class="brand-emblem brand-emblem-sm" width="40" height="40" />
+        <div>
+          <strong>ট্রাইব ও এডভেঞ্চার — TOA</strong>
+          <span>বাংলা ডকুমেন্টারি ও অভিযান সংগ্রহশালা</span>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="ফুটার লিংক">
+        <a href="#featured">নির্বাচিত</a>
+        <a href="#archive">আর্কাইভ</a>
+        <a href="#expeditions">অভিযান সূচি</a>
+        <a href="https://www.youtube.com/channel/UCETUe8VnXn1VieGQga8PjMg" target="_blank" rel="noopener noreferrer">YouTube চ্যানেল</a>
+        <a href="#hero" class="back-top-link">উপরে যান ↑</a>
+      </nav>
+
+      <p class="footer-copy">© ২০২৬ ট্রাইব ও এডভেঞ্চার — TOA। সর্বস্বত্ব সংরক্ষিত।</p>
+    </div>
+  </footer>
+
+  <!-- Minimal Cinema Lightbox Modal -->
+  <div class="cinema-modal" id="videoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="cinema-backdrop" id="modalBackdrop"></div>
+    <div class="cinema-shell" id="modalDialog">
+      <div class="cinema-bar">
+        <h3 id="modalTitle">ডকুমেন্টারি প্লেয়ার</h3>
+        <button type="button" class="cinema-close" id="modalClose" aria-label="প্লেয়ার বন্ধ করুন">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="cinema-stage">
+        <iframe
+          id="modalIframe"
+          src=""
+          title="YouTube ডকুমেন্টারি প্লেয়ার"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div class="cinema-foot">
+        <span class="cinema-note cinema-note-desktop">বন্ধ করতে ESC চাপুন</span>
+        <span class="cinema-note cinema-note-mobile">বাইরে ট্যাপ করলে বন্ধ হবে</span>
+        <a id="modalYoutubeLink" href="#" target="_blank" rel="noopener noreferrer" class="link-editorial">
+          <span>ইউটিউবে সরাসরি দেখুন</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- GSAP 3 + ScrollTrigger + Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="script.js?v=6"></script>
+</body>
+</html>
